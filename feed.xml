@@ -6,7 +6,7 @@
     <atom:link href="https://augustorpo.github.io/slow-ab98273a9a09fb68/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private bedtime history podcast made for Augusto Restrepo. A calm narrator tells real, carefully researched history (cities, inventors, ancient worlds) at an unhurried pace.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 17 Nov 2026 06:45:09 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:57:56 -0500</lastBuildDate>
     <itunes:author>Slow History</itunes:author>
     <itunes:summary>A private bedtime history podcast made for Augusto Restrepo. A calm narrator tells real, carefully researched history (cities, inventors, ancient worlds) at an unhurried pace.</itunes:summary>
     <itunes:subtitle>Real history, calmly told.</itunes:subtitle>
@@ -17,6 +17,50 @@
     <image><url>https://augustorpo.github.io/slow-ab98273a9a09fb68/cover.jpg</url><title>Slow History</title><link>https://augustorpo.github.io/slow-ab98273a9a09fb68/</link></image>
     <itunes:category text="History"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Marcus Aurelius: The Philosopher on the Frontier</title>
+      <description>Along the misty banks of the Danube in the second century, the Roman emperor Marcus Aurelius kept a private notebook in Greek to steady his own mind amid war, plague, and the endless paperwork of empire. This episode follows his path from a quiet childhood on Rome's Caelian Hill and his warm letters with his tutor Fronto to his Stoic apprenticeship under Antoninus Pius, his co-rule with Lucius Verus, and the long northern campaigns. It ends away from the frontier, in the coastal quiet of Alsium and the autumn olive groves of Lorium.
+
+Chapters:
+00:14 The River at Dusk
+03:51 The Boy on the Caelian Hill
+08:12 The Choice of Hadrian
+12:45 The Rhetoric of Fronto
+16:30 The Stoic Teachers
+20:35 Two Augusti in Rome
+25:25 The Shadow of the Antonine Plague
+29:36 Crossing the Danube
+33:49 Storms, Treaties, and a Rumour from the East
+39:11 Notes to Himself
+44:17 The Judge and the Ledger
+49:30 Four Days at Alsium
+52:55 The Villa at Lorium
+56:37 Evening in the Hills</description>
+      <itunes:summary>Along the misty banks of the Danube in the second century, the Roman emperor Marcus Aurelius kept a private notebook in Greek to steady his own mind amid war, plague, and the endless paperwork of empire. This episode follows his path from a quiet childhood on Rome's Caelian Hill and his warm letters with his tutor Fronto to his Stoic apprenticeship under Antoninus Pius, his co-rule with Lucius Verus, and the long northern campaigns. It ends away from the frontier, in the coastal quiet of Alsium and the autumn olive groves of Lorium.
+
+Chapters:
+00:14 The River at Dusk
+03:51 The Boy on the Caelian Hill
+08:12 The Choice of Hadrian
+12:45 The Rhetoric of Fronto
+16:30 The Stoic Teachers
+20:35 Two Augusti in Rome
+25:25 The Shadow of the Antonine Plague
+29:36 Crossing the Danube
+33:49 Storms, Treaties, and a Rumour from the East
+39:11 Notes to Himself
+44:17 The Judge and the Ledger
+49:30 Four Days at Alsium
+52:55 The Villa at Lorium
+56:37 Evening in the Hills</itunes:summary>
+      <itunes:author>Slow History</itunes:author>
+      <enclosure url="https://augustorpo.github.io/slow-ab98273a9a09fb68/episodes/marcus-aurelius-the-philosopher-on-the-frontier.mp3" length="36012437" type="audio/mpeg"/>
+      <guid isPermaLink="false">marcus-aurelius-the-philosopher-on-the-frontier</guid>
+      <pubDate>Fri, 25 Dec 2026 22:57:56 -0500</pubDate>
+      <itunes:duration>01:00:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Marie Curie, Part 2: The Garden of the Radium Institute</title>
       <description>The second of two nights with Marie Curie. It opens in September 1914, as she carries France's radium to Bordeaux and hurries back to Paris, then goes back to the years after the first Nobel Prize, Pierre's sudden death in 1906, her chair at the Sorbonne, the 1911 Nobel Prize, and the little X-ray cars she drove to the front in the First World War. From there it follows the Radium Institute and her daughter Irène, and ends on a June evening in the garden of lime trees and roses she planted in Paris.
