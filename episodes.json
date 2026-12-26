@@ -506,5 +506,16 @@
     "pub_iso": "2026-12-25T22:57:56-05:00",
     "guid": "marcus-aurelius-the-philosopher-on-the-frontier",
     "slug": "marcus-aurelius-the-philosopher-on-the-frontier"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "John Harrison and the Search for Longitude",
+    "description": "For centuries, ocean navigators could read their latitude from the sun and stars, yet had no reliable way to measure how far east or west they had sailed. This unhurried episode traces the search for longitude across the eighteenth century—from the 1707 Scilly naval disaster and the Longitude Act of 1714 to the quiet Lincolnshire workshop where carpenter John Harrison shaped oak, lignum vitae, brass, and diamond into the first true marine chronometers. Along the way, we meet astronomer Nevil Maskelyne and his Nautical Almanac, watchmaker Larcum Kendall, and Captain James Cook, following the patient craft that finally brought steady time to the open sea.\n\nChapters:\n00:14 The Grid Upon the Water\n05:20 October off the Scilly Isles\n09:59 The Act of 1714\n14:28 The Sky as a Clock\n19:19 A Carpenter in Lincolnshire\n23:45 Lignum Vitae and the Grasshopper\n28:17 The Journey to London and H1\n32:25 The Voyage to Lisbon\n36:24 Twenty Years of Brass: H2 and H3\n40:31 The Watch in the Pocket: H4\n44:55 Jamaica, Barbados, and the Board\n50:11 Nevil Maskelyne and the Nautical Almanac\n54:24 Larcum Kendall, Captain Cook, and the King\n59:30 Greenwich Time and Calm Night Seas",
+    "file": "john-harrison-longitude.mp3",
+    "length": 38510191,
+    "duration": "01:04:11",
+    "pub_iso": "2026-12-25T23:04:07-05:00",
+    "guid": "john-harrison-longitude",
+    "slug": "john-harrison-longitude"
   }
 ]

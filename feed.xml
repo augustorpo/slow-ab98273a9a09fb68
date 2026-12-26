@@ -6,7 +6,7 @@
     <atom:link href="https://augustorpo.github.io/slow-ab98273a9a09fb68/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private bedtime history podcast made for Augusto Restrepo. A calm narrator tells real, carefully researched history (cities, inventors, ancient worlds) at an unhurried pace.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:57:56 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:04:07 -0500</lastBuildDate>
     <itunes:author>Slow History</itunes:author>
     <itunes:summary>A private bedtime history podcast made for Augusto Restrepo. A calm narrator tells real, carefully researched history (cities, inventors, ancient worlds) at an unhurried pace.</itunes:summary>
     <itunes:subtitle>Real history, calmly told.</itunes:subtitle>
@@ -17,6 +17,50 @@
     <image><url>https://augustorpo.github.io/slow-ab98273a9a09fb68/cover.jpg</url><title>Slow History</title><link>https://augustorpo.github.io/slow-ab98273a9a09fb68/</link></image>
     <itunes:category text="History"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>John Harrison and the Search for Longitude</title>
+      <description>For centuries, ocean navigators could read their latitude from the sun and stars, yet had no reliable way to measure how far east or west they had sailed. This unhurried episode traces the search for longitude across the eighteenth century—from the 1707 Scilly naval disaster and the Longitude Act of 1714 to the quiet Lincolnshire workshop where carpenter John Harrison shaped oak, lignum vitae, brass, and diamond into the first true marine chronometers. Along the way, we meet astronomer Nevil Maskelyne and his Nautical Almanac, watchmaker Larcum Kendall, and Captain James Cook, following the patient craft that finally brought steady time to the open sea.
+
+Chapters:
+00:14 The Grid Upon the Water
+05:20 October off the Scilly Isles
+09:59 The Act of 1714
+14:28 The Sky as a Clock
+19:19 A Carpenter in Lincolnshire
+23:45 Lignum Vitae and the Grasshopper
+28:17 The Journey to London and H1
+32:25 The Voyage to Lisbon
+36:24 Twenty Years of Brass: H2 and H3
+40:31 The Watch in the Pocket: H4
+44:55 Jamaica, Barbados, and the Board
+50:11 Nevil Maskelyne and the Nautical Almanac
+54:24 Larcum Kendall, Captain Cook, and the King
+59:30 Greenwich Time and Calm Night Seas</description>
+      <itunes:summary>For centuries, ocean navigators could read their latitude from the sun and stars, yet had no reliable way to measure how far east or west they had sailed. This unhurried episode traces the search for longitude across the eighteenth century—from the 1707 Scilly naval disaster and the Longitude Act of 1714 to the quiet Lincolnshire workshop where carpenter John Harrison shaped oak, lignum vitae, brass, and diamond into the first true marine chronometers. Along the way, we meet astronomer Nevil Maskelyne and his Nautical Almanac, watchmaker Larcum Kendall, and Captain James Cook, following the patient craft that finally brought steady time to the open sea.
+
+Chapters:
+00:14 The Grid Upon the Water
+05:20 October off the Scilly Isles
+09:59 The Act of 1714
+14:28 The Sky as a Clock
+19:19 A Carpenter in Lincolnshire
+23:45 Lignum Vitae and the Grasshopper
+28:17 The Journey to London and H1
+32:25 The Voyage to Lisbon
+36:24 Twenty Years of Brass: H2 and H3
+40:31 The Watch in the Pocket: H4
+44:55 Jamaica, Barbados, and the Board
+50:11 Nevil Maskelyne and the Nautical Almanac
+54:24 Larcum Kendall, Captain Cook, and the King
+59:30 Greenwich Time and Calm Night Seas</itunes:summary>
+      <itunes:author>Slow History</itunes:author>
+      <enclosure url="https://augustorpo.github.io/slow-ab98273a9a09fb68/episodes/john-harrison-longitude.mp3" length="38510191" type="audio/mpeg"/>
+      <guid isPermaLink="false">john-harrison-longitude</guid>
+      <pubDate>Fri, 25 Dec 2026 23:04:07 -0500</pubDate>
+      <itunes:duration>01:04:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Marcus Aurelius: The Philosopher on the Frontier</title>
       <description>Along the misty banks of the Danube in the second century, the Roman emperor Marcus Aurelius kept a private notebook in Greek to steady his own mind amid war, plague, and the endless paperwork of empire. This episode follows his path from a quiet childhood on Rome's Caelian Hill and his warm letters with his tutor Fronto to his Stoic apprenticeship under Antoninus Pius, his co-rule with Lucius Verus, and the long northern campaigns. It ends away from the frontier, in the coastal quiet of Alsium and the autumn olive groves of Lorium.
