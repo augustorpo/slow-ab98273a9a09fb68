@@ -6,7 +6,7 @@
     <atom:link href="https://augustorpo.github.io/slow-ab98273a9a09fb68/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private bedtime history podcast made for Augusto Restrepo. A calm narrator tells real, carefully researched history (cities, inventors, ancient worlds) at an unhurried pace.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:05:01 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:11:49 -0500</lastBuildDate>
     <itunes:author>Slow History</itunes:author>
     <itunes:summary>A private bedtime history podcast made for Augusto Restrepo. A calm narrator tells real, carefully researched history (cities, inventors, ancient worlds) at an unhurried pace.</itunes:summary>
     <itunes:subtitle>Real history, calmly told.</itunes:subtitle>
@@ -17,6 +17,50 @@
     <image><url>https://augustorpo.github.io/slow-ab98273a9a09fb68/cover.jpg</url><title>Slow History</title><link>https://augustorpo.github.io/slow-ab98273a9a09fb68/</link></image>
     <itunes:category text="History"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Silk Road: From Chang'an to Samarkand</title>
+      <description>A calm, unhurried journey along the overland relay routes between Tang Chang'an and Samarkand. From Emperor Wu's envoy Zhang Qian and the Western Market of Chang'an, we travel through the Hexi Corridor and the caves of Dunhuang, skirt the Taklamakan via Turpan's underground karez canals and Khotan's jade rivers, cross the high passes of the Pamirs with Bactrian camel caravans, and arrive among the Sogdian merchants, paper mills, orchards, and quiet evening caravanserais of Samarkand.
+
+Chapters:
+00:14 A Road That Had No Name
+04:22 Zhang Qian and the Heavenly Horses
+09:00 The Western Market of Chang'an
+13:18 The Hexi Corridor and the Jade Gate
+17:25 Dunhuang and the Caves of a Thousand Buddhas
+21:53 The Rim of the Taklamakan: Turpan and the Karez
+26:04 Kucha, Khotan, and the Southern Sands
+30:25 Kashgar, Where the Roads Meet
+34:33 Over the Onion Mountains
+38:35 The Sogdians and Their Letters
+43:07 What Traveled in the Saddlebags
+48:11 Pilgrims, Scholars, and Quiet Faiths
+52:40 Samarkand, the Oasis of the Zeravshan
+56:54 Evening in the Caravanserai</description>
+      <itunes:summary>A calm, unhurried journey along the overland relay routes between Tang Chang'an and Samarkand. From Emperor Wu's envoy Zhang Qian and the Western Market of Chang'an, we travel through the Hexi Corridor and the caves of Dunhuang, skirt the Taklamakan via Turpan's underground karez canals and Khotan's jade rivers, cross the high passes of the Pamirs with Bactrian camel caravans, and arrive among the Sogdian merchants, paper mills, orchards, and quiet evening caravanserais of Samarkand.
+
+Chapters:
+00:14 A Road That Had No Name
+04:22 Zhang Qian and the Heavenly Horses
+09:00 The Western Market of Chang'an
+13:18 The Hexi Corridor and the Jade Gate
+17:25 Dunhuang and the Caves of a Thousand Buddhas
+21:53 The Rim of the Taklamakan: Turpan and the Karez
+26:04 Kucha, Khotan, and the Southern Sands
+30:25 Kashgar, Where the Roads Meet
+34:33 Over the Onion Mountains
+38:35 The Sogdians and Their Letters
+43:07 What Traveled in the Saddlebags
+48:11 Pilgrims, Scholars, and Quiet Faiths
+52:40 Samarkand, the Oasis of the Zeravshan
+56:54 Evening in the Caravanserai</itunes:summary>
+      <itunes:author>Slow History</itunes:author>
+      <enclosure url="https://augustorpo.github.io/slow-ab98273a9a09fb68/episodes/2026-12-25-silk-road-changan-to-samarkand.mp3" length="36857136" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-25-silk-road-changan-to-samarkand</guid>
+      <pubDate>Fri, 25 Dec 2026 23:11:49 -0500</pubDate>
+      <itunes:duration>01:01:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Kyoto: A Thousand Years of Wood, Gardens, and Temples</title>
       <description>From the autumn of 794, when Emperor Kanmu staked out the grid of Heian-kyō in the Yamashiro Basin, Kyoto endured for more than a millennium as a city of cypress wood, raked gravel, and mountain water. This unhurried journey follows the life of the old imperial capital through Heian court literature, nail-free wooden joinery, the quiet resilience after the Ōnin War, Zen dry gardens, the Way of Tea, Nishijin silk weavers, machiya townhouses, and the Lake Biwa Canal, settling at last into evening along the Kamo River.
