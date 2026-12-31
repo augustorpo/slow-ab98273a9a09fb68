@@ -6,7 +6,7 @@
     <atom:link href="https://augustorpo.github.io/slow-ab98273a9a09fb68/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private bedtime history podcast made for Augusto Restrepo. A calm narrator tells real, carefully researched history (cities, inventors, ancient worlds) at an unhurried pace.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:11:49 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:00:18 -0500</lastBuildDate>
     <itunes:author>Slow History</itunes:author>
     <itunes:summary>A private bedtime history podcast made for Augusto Restrepo. A calm narrator tells real, carefully researched history (cities, inventors, ancient worlds) at an unhurried pace.</itunes:summary>
     <itunes:subtitle>Real history, calmly told.</itunes:subtitle>
@@ -17,6 +17,50 @@
     <image><url>https://augustorpo.github.io/slow-ab98273a9a09fb68/cover.jpg</url><title>Slow History</title><link>https://augustorpo.github.io/slow-ab98273a9a09fb68/</link></image>
     <itunes:category text="History"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Napoleon: From the Corsican Shore to the Gardens of Malmaison</title>
+      <description>A calm, unhurried journey through the life of Napoleon Bonaparte, told through places, travels and daily life rather than battles. From his childhood in the harbour town of Ajaccio and his school years at Brienne and the École Militaire in Paris, it follows him to Joséphine and the gardens of Malmaison, to the scholars and the Rosetta Stone in Egypt, and through the Civil Code and the rebuilding of Paris. It closes with the quiet islands of Elba and Saint Helena, and ends on an evening in the gardens of Malmaison. Along the way, gentle reminders of the people, the year and the place are woven naturally into the narration.
+
+Chapters:
+00:14 The Harbour Town of Ajaccio
+04:58 Autun and the School at Brienne
+09:20 The École Militaire in Paris
+13:14 A Young Officer Between Two Islands
+18:07 Joséphine
+22:52 The Voyage to Egypt
+27:03 The Scholars of Cairo
+31:12 The Stone Found at Rosetta
+36:18 The First Consul and the Civil Code
+41:09 Water, Bridges and the Streets of Paris
+45:13 A Working Day, and Malmaison
+49:22 The Empire, Told Quietly
+53:43 Elba
+57:31 Saint Helena, and an Evening Garden</description>
+      <itunes:summary>A calm, unhurried journey through the life of Napoleon Bonaparte, told through places, travels and daily life rather than battles. From his childhood in the harbour town of Ajaccio and his school years at Brienne and the École Militaire in Paris, it follows him to Joséphine and the gardens of Malmaison, to the scholars and the Rosetta Stone in Egypt, and through the Civil Code and the rebuilding of Paris. It closes with the quiet islands of Elba and Saint Helena, and ends on an evening in the gardens of Malmaison. Along the way, gentle reminders of the people, the year and the place are woven naturally into the narration.
+
+Chapters:
+00:14 The Harbour Town of Ajaccio
+04:58 Autun and the School at Brienne
+09:20 The École Militaire in Paris
+13:14 A Young Officer Between Two Islands
+18:07 Joséphine
+22:52 The Voyage to Egypt
+27:03 The Scholars of Cairo
+31:12 The Stone Found at Rosetta
+36:18 The First Consul and the Civil Code
+41:09 Water, Bridges and the Streets of Paris
+45:13 A Working Day, and Malmaison
+49:22 The Empire, Told Quietly
+53:43 Elba
+57:31 Saint Helena, and an Evening Garden</itunes:summary>
+      <itunes:author>Slow History</itunes:author>
+      <enclosure url="https://augustorpo.github.io/slow-ab98273a9a09fb68/episodes/napoleon-from-the-corsican-shore-to-the-gardens-of-malmaison.mp3" length="36838136" type="audio/mpeg"/>
+      <guid isPermaLink="false">napoleon-from-the-corsican-shore-to-the-gardens-of-malmaison</guid>
+      <pubDate>Wed, 30 Dec 2026 20:00:18 -0500</pubDate>
+      <itunes:duration>01:01:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Silk Road: From Chang'an to Samarkand</title>
       <description>A calm, unhurried journey along the overland relay routes between Tang Chang'an and Samarkand. From Emperor Wu's envoy Zhang Qian and the Western Market of Chang'an, we travel through the Hexi Corridor and the caves of Dunhuang, skirt the Taklamakan via Turpan's underground karez canals and Khotan's jade rivers, cross the high passes of the Pamirs with Bactrian camel caravans, and arrive among the Sogdian merchants, paper mills, orchards, and quiet evening caravanserais of Samarkand.
